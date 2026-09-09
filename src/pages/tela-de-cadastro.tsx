@@ -62,6 +62,11 @@ export function TelaDeCadastro({ cliente }: PropsDaTela) {
           <Link className="formulario__link" to="/entrar">
             Entrar
           </Link>
+          {' · '}
+          Não recebeu?{' '}
+          <Link className="formulario__link" to="/reenviar-verificacao">
+            Reenviar
+          </Link>
         </p>
       </LayoutDeAutenticacao>
     );
